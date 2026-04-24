@@ -1,0 +1,11 @@
+pyproject.toml
+mypandas/__init__.py
+mypandas/dataframe.py
+mypandas/io.py
+mypandas/series.py
+mypandas/utils.py
+mypandas.egg-info/PKG-INFO
+mypandas.egg-info/SOURCES.txt
+mypandas.egg-info/dependency_links.txt
+mypandas.egg-info/top_level.txt
+tests/test_dataframe.py
